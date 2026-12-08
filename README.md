@@ -28,18 +28,6 @@ I'm **Pond**, a full-stack developer based in Bangkok. I build web and mobile pr
 - 💼 **Looking for:** a permanent full-stack developer role — [let's talk](mailto:pasupong.seelalek@gmail.com)
 - ⚡ **Strongest with:** TypeScript, React / Next.js, C# / ASP.NET Core, PostgreSQL
 
-<!-- ═══════════════ FEATURED PROJECTS ═══════════════ -->
-
-## 🚀 Featured projects
-
-<!-- TODO: replace each REPO_URL with the real repo link. Delete any row that isn't public yet. -->
-
-| Project | What it is | Stack |
-| :-- | :-- | :-- |
-| **[PayGuard AI](REPO_URL)** | AI agent that validates payroll against company policy, with structured output and webhook escalation to Discord/Slack | Next.js · TypeScript · Vercel AI SDK · PostgreSQL + pgvector · Docker |
-| **[Recall](REPO_URL)** | Local-first spaced-repetition flashcard app with FSRS-5 scheduling and AI deck generation | Flutter · Drift/SQLite · Supabase |
-| **[Dota Draft Predictor](REPO_URL)** | Predicts Dota 2 draft win rates, extended with pro team/player effects and in-game event predictions | Next.js · TypeScript |
-
 <!-- ═══════════════ TECH STACK ═══════════════ -->
 
 ## 🧰 Tech stack
