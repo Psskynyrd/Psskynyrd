@@ -1,65 +1,76 @@
+<!-- ═══════════════ HEADER ═══════════════ -->
+<div align="center">
 
-# Hi there  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbzFvaGhxZXJhYjBsaTM0NWdlYWw4cnNoZm1lNDZtaXBmMHdkamJ2ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/d2jibZKKA0k3RUgU/200.webp" width="90"> 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0f2027,50:1b6b3a,100:22c55e&text=Pasupong%20Seelalek&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Full-stack%20Developer%20%C2%B7%20Bangkok%2C%20Thailand%20%F0%9F%87%B9%F0%9F%87%AD&descAlignY=60&descSize=18" alt="Pasupong Seelalek — Full-stack Developer" width="100%" />
 
-<!--<div align="center">
-    <img alt="visitor's count" src="https://profile-counter.glitch.me/Psskynyrd/count.svg">
-</div> -->  
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3000&pause=1200&color=22C55E&center=true&vCenter=true&width=640&height=40&lines=Hi%2C+I'm+Pond+%F0%9F%91%8B;Full-stack+developer+%C2%B7+React+%26+Next.js;ASP.NET+Core+%C2%B7+PostgreSQL+%C2%B7+Flutter;Open+to+full-time+roles" alt="Typing SVG" />
+</a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=25&duration=2000&pause=1000&color=02F707&background=363636&center=true&vCenter=true&width=435&height=100&lines=Welcome+;My+name+is+Pasupong+Seelalek)](https://git.io/typing-svg)
+<br/>
 
-- My name is **Pasupong Seelalek (POND)**
-- Currently work in  <img src="https://img.freepik.com/free-vector/illustration-thailand-flag_53876-27145.jpg" width="30"> **Thailand**
+<a href="https://www.p-seelalek.me"><img src="https://img.shields.io/badge/Portfolio-p--seelalek.me-22c55e?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/pasupong-seelalek-034622139"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:pasupong.seelalek@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://line.me/ti/p/kj0gLK_wQ9"><img src="https://img.shields.io/badge/LINE-00C300?style=flat-square&logo=line&logoColor=white" alt="LINE" /></a>
+<a href="https://steamcommunity.com/id/PasuSeela/"><img src="https://img.shields.io/badge/Steam-171a21?style=flat-square&logo=steam&logoColor=white" alt="Steam" /></a>
 
-<div id="competencies">
-  <h2 align="left" style="display: flex; justify-content: center; align-items: center;">
-    <span>Reach Me Out!!:</span>
-  </h2>
 </div>
 
-<a href="https://www.p-seelalek.me" target="_blank">
-<p>My Portfolio Website</p>
-</a>
+<!-- ═══════════════ ABOUT ═══════════════ -->
 
-<a href="https://steamcommunity.com/id/PasuSeela/" target="_blank">
-<img src="https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white" />
-</a>
-<a href="mailto:pasupong.seelalek@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://line.me/ti/p/kj0gLK_wQ9" target="_blank">
-<img src="https://img.shields.io/badge/Line-00C300?style=for-the-badge&logo=line&logoColor=white" />
-</a>
-<a  href="https://www.linkedin.com/in/pasupong-seelalek-034622139"  target="_blank"><img  alt="LinkedIn"  src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<hr />
+## 👨‍💻 About me
 
-<div id="competencies">
-  <h2 align="left" style="display: flex; justify-content: center; align-items: center;">
-    <span>Competencies:</span>
-  </h2>
-</div>
+I'm **Pond**, a full-stack developer based in Bangkok. I build web and mobile products end to end — from database design and APIs to polished interfaces — and I've been freelancing with clients since January 2026.
 
-<div>
-<img src="https://img.shields.io/badge/C-black?style=for-the-badge&logo=c&labelColor=black&color=404040" /> 
-<img src="https://img.shields.io/badge/CPP-blue?style=for-the-badge&logo=cplusplus&logoColor=blue&color=00599C&labelColor=black"/> 
-<img src="https://img.shields.io/badge/Javascript-yellow?style=for-the-badge&logo=javascript&labelColor=black&color=DFA200" /> <img src="https://img.shields.io/badge/Typescript-blue?style=for-the-badge&logo=typescript&labelColor=black&color=blue" /> <img src="https://img.shields.io/badge/Python-yellow?style=for-the-badge&logo=python&labelColor=black&color=yellow" /> <img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" /> <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-red?style=for-the-badge&logo=html5&labelColor=black&color=E34F26"/> <img src="https://img.shields.io/badge/CSS3-white?style=for-the-badge&logo=css3&logoColor=1572B6&labelColor=black&color=1572B6" /> <img src="https://img.shields.io/badge/Bootstrap-purple?style=for-the-badge&logo=bootstrap&labelColor=black&color=7952B3"/> <img src="https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express&labelColor=black&color=1f1f1f"/> <img src="https://img.shields.io/badge/React-blue?style=for-the-badge&logo=react&labelColor=black&color=3a8296"/> <img src="https://img.shields.io/badge/Node.JS-blue?style=for-the-badge&logo=node.js&logoColor=lime&labelColor=black&color=236b23"/> <img src="https://img.shields.io/badge/Tailwind%20CSS-black?style=for-the-badge&logo=tailwindcss&labelColor=black&color=1CA1B8"/> <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=Next.js&&logoColor=white&labelColor=black&color=2E2E2E"/> <img src="https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white"/> <img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white"/> <img src="https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white"/> <img src="https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D"/>
-<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" /> <img src="https://img.shields.io/badge/mariadb-black?style=for-the-badge&logo=mariadb&logoColor=white&labelColor=001A22&color=003545"/> <img src="https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb&labelColor=black&color=409040"/> <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" /> <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens"/> <img src="https://img.shields.io/badge/Rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
-<img src="https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=for-the-badge&logo=neovim&logoColor=white"/> <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"/> <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white"/> <img src="https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515"/> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/> <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/> <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
-<img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white"/> <img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white"/> <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/> <img src="https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white"/> <img src="https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white" />
-</div>
+- 🔭 **Right now:** building AI-powered tools and shipping client projects
+- 🎓 **Studying:** B.Sc. Data Science & IT, Thonburi University (expected 2027)
+- 💼 **Looking for:** a permanent full-stack developer role — [let's talk](mailto:pasupong.seelalek@gmail.com)
+- ⚡ **Strongest with:** TypeScript, React / Next.js, C# / ASP.NET Core, PostgreSQL
 
+<!-- ═══════════════ FEATURED PROJECTS ═══════════════ -->
 
-<hr />
+## 🚀 Featured projects
+
+<!-- TODO: replace each REPO_URL with the real repo link. Delete any row that isn't public yet. -->
+
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| **[PayGuard AI](REPO_URL)** | AI agent that validates payroll against company policy, with structured output and webhook escalation to Discord/Slack | Next.js · TypeScript · Vercel AI SDK · PostgreSQL + pgvector · Docker |
+| **[Recall](REPO_URL)** | Local-first spaced-repetition flashcard app with FSRS-5 scheduling and AI deck generation | Flutter · Drift/SQLite · Supabase |
+| **[Dota Draft Predictor](REPO_URL)** | Predicts Dota 2 draft win rates, extended with pro team/player effects and in-game event predictions | Next.js · TypeScript |
+
+<!-- ═══════════════ TECH STACK ═══════════════ -->
+
+## 🧰 Tech stack
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,cs,py,go,kotlin,dart,cpp,c,php&perline=10" alt="Languages" />
+
+**Frontend & mobile**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vue,html,css,bootstrap,flutter&perline=10" alt="Frontend and mobile" />
+
+**Backend & databases**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,flask,postgres,mongodb,mysql,firebase,rabbitmq&perline=10" alt="Backend and databases" />
+
+**Tools & infrastructure**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,bitbucket,docker,kubernetes,linux,ubuntu,neovim,vscode,visualstudio,postman,jira&perline=13" alt="Tools and infrastructure" />
+
+<!-- ═══════════════ STATS ═══════════════ -->
+
+## 📊 GitHub activity
 
 <div align="center">
-  <!-- <img src="https://streak-stats.demolab.com?user=psskynyrd&theme=chartreuse-dark&border_radius=10&card_width=495" /> -->
-    <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=Psskynyrd&theme=onedark" alt="GitHub Streak" /></a>
-</div> 
-<!--[![GitHub Streak](https://streak-stats.demolab.com?user=Psskynyrd)](https://git.io/streak-stats) -->
 
+<a href="https://git.io/streak-stats">
+  <img src="https://streak-stats.demolab.com?user=Psskynyrd&theme=github-green&hide_border=true&border_radius=10" alt="GitHub streak" />
+</a>
+
+</div>
+
+## ⏱️ Coding time
+
+<!-- Keep the START/END markers below exactly as they are — the WakaTime action rewrites what's between them. -->
 <!--START_SECTION:waka-->
 
 ```rust
@@ -78,22 +89,10 @@ Other                              28 hrs 23 mins        >----------------------
 
 <!--END_SECTION:waka-->
 
-<!-- ![GitHub metrics](https://metrics.lecoq.io/Psskynyrd)  -->
+<!-- ═══════════════ FOOTER ═══════════════ -->
 
-<!-- <hr /> -->
+<div align="center">
 
-<!-- <div>
-<p align="center">
-<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=21fs2dcl4blk7o74mypil3dna&redirect=true" target="_blank">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=21fs2dcl4blk7o74mypil3dna&cover_image=true&theme=compact&show_offline=false&background_color=121212&interchange=false">
-  </a>
-  <img src="https://spotify-recently-played-readme.vercel.app/api?user=21fs2dcl4blk7o74mypil3dna&count=9">
-</p><p align="center">
-  <a href="https://www.youtube.com/channel/UCpKizIKSk8ga_LCI3e3GUig" target="_blank"><img alt="youtube" src="https://youtube-stats-card.vercel.app/api?channelid=UCDADfUXWbPuTO3vlZVX83eQ" /></a> 
-</p>
-</div> -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:22c55e,50:1b6b3a,100:0f2027&section=footer" alt="" width="100%" />
 
-
-<!-- <hr /> -->
-
-
+</div>
